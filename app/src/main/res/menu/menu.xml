@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/sms"
+        android:title="SMS"
+        android:icon="@drawable/baseline_sms_24" />
+    <item
+        android:id="@+id/save"
+        android:title="Save"
+        android:icon="@drawable/baseline_save_alt_24" />
+    <item
+        android:id="@+id/share"
+        android:title="Share"
+        android:icon="@drawable/baseline_ios_share_24"/>
+</menu>
